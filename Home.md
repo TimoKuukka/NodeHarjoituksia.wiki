@@ -29,3 +29,11 @@ app.get('/', (req, res) => {
     })
 });
 ```
+
+## Sähkön hinta tunneittain sivu
+
+Tämän sivun data saadaan samasta lähteestä ja lähes samalla funktiolla, kuin kotisivunkin data:
+
+![priceHourly](https://github.com/TimoKuukka/NodeHarjoituksia/blob/main/priceHourly.png)
+
+Kyselyn tulosjoukosta luetaan kuitenkin kaikki rivit ja renderöidään ne html-taulukoksi.
