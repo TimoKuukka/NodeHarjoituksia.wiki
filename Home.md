@@ -1,6 +1,7 @@
 # Sivujen dynaaminen data
 
-kuva
+[Index-app-db](https://github.com/TimoKuukka/NodeHarjoituksia/blob/main/Index-app-db.png)
+
 
 Kotisivun renderöintiin tarvittavan datan hakemisessa SQL-lause on määritelty tiedostossa 'getPriceData.js'
 
