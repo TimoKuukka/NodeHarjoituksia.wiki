@@ -1,6 +1,6 @@
 # Sivujen dynaaminen data
 
-[Index-app-db](https://raw.githubusercontent.com/TimoKuukka/NodeHarjoituksia/main/Index-app-db.png)
+![https://raw.githubusercontent.com/TimoKuukka/NodeHarjoituksia/main/Index-app-db.png](Index-app-db)
 
 
 Kotisivun renderöintiin tarvittavan datan hakemisessa SQL-lause on määritelty tiedostossa 'getPriceData.js'
