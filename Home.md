@@ -1,11 +1,13 @@
 # Sivujen dynaaminen data
 
+Eri sivujen dynaaminen data luodaan `app.js`-tiedoston reitityslohkoissa. Tietojen hakemiseen on luotu erilliset moduulit, jotta työt voidaan jakaa usemman sovelluskehittäjän kesken siten, että kukin koodaa omaa tiedostoaan. Tällöin vältytään yhdistämisvirheiltä (merge conflict). Seuraavissa kaavioissa on kuvattu, mitä tiedostoja, Handlebars-paikkamerkkejä ja näkymiä tai tauluja tietojen tuottamiseen tarvitaan.
+
 ![index-app-db](https://github.com/TimoKuukka/NodeHarjoituksia/blob/main/Index-app-db.png)
 
 
-Kotisivun renderöintiin tarvittavan datan hakemisessa SQL-lause on määritelty tiedostossa 'getPriceData.js'
+Kotisivun renderöintiin tarvittavan datan hakemisessa SQL-lause on määritelty tiedostossa `getHomePageData.js`
 
-Kotisivun dynaaminen data renderöidään 'app.js'-tiedostossa seuraavasti:
+Kotisivun dynaaminen data renderöidään `app.js`-tiedostossa seuraavasti:
 
 ```
 // Route to home page 
